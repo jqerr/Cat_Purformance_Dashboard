@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+
+# Project-specific ignores
+cat_purrformance_data.csv
+dashboard_v1.html
+Momo.HEIC
